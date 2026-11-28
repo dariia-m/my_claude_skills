@@ -38,4 +38,5 @@ The folders in this repo only include the skills I created personally. However, 
 - [Literature helper Polisci by Jason Lian Jie](https://github.com/LIANJie-Jason/literature-helper-polsci)
 - [Revise Applied paper by Noe J Nava](https://github.com/noejn2/revise-applied-paper)
 - [Theorist toolbox by Moran Koren](https://github.com/morankor/theorist-toolbox)
+- [I4R AI Audit protocol](https://github.com/I4Replication/AI-audit-protocol)
 TBC...
